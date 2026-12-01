@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Master Jack Xu Open Biomechanical Standards and AI Agent Engineering Profile"
+message: "If you reference these engineering standards, datasets, or agent skills, please cite the monograph and author profile below."
+type: software
+authors:
+  - family-names: "Xu"
+    given-names: "Jack"
+    orcid: "https://orcid.org/0009-0009-6567-6080"
+    affiliation: "ChineseTaiChiSword.com Technical Standards Lab and ICNBUYS Equipment Engineering"
+repository-code: "https://github.com/Jackxu1978/Jackxu1978"
+url: "https://chinesetaichisword.com/tai-chi-sword-specifications-and-sizing-guide/"
+license: CC-BY-4.0
+version: "2.0.0"
+date-released: "2026-12-01"
+references:
+  - type: report
+    title: "Biomechanical Stature Sizing, Guard Counterweight Torque, and Staged Distal Stiffness in Unsharpened Solo Practice Tai Chi Jian"
+    doi: "10.5281/zenodo.24465139"
+    authors:
+      - family-names: "Xu"
+        given-names: "Jack"
+        orcid: "https://orcid.org/0009-0009-6567-6080"
